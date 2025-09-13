@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed El-Maghraby | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Fade-in animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 1s ease-out;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="text-white font-sans">
+
+  <!-- Header -->
+  <header id="navbar" class="flex flex-row justify-between items-center p-5 bg-black bg-opacity-60 fixed w-full top-0 z-50 transition-all duration-500">
+    <h1 class="font-mono font-bold text-lg">Mohamed El-Maghraby</h1>
+    <nav class="flex space-x-6">
+      <a href="#home" class="hover:text-amber-400">Home</a>
+      <a href="#about" class="hover:text-amber-400">About</a>
+      <a href="#projects" class="hover:text-amber-400">Projects</a>
+      <a href="#contact" class="hover:text-amber-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Background wrapper (Hero + About share the background image) -->
+  <div style="background-image: url('me.jpeg'); background-size: cover; background-position: top; background-attachment: fixed;">
+
+    <!-- Hero Section -->
+    <section id="home" class="h-screen flex flex-col items-center justify-center text-center bg-black bg-opacity-40 fade-in">
+      <h2 class="text-5xl font-bold mb-4">Hello, I'm Mohamed</h2>
+      <p class="text-lg max-w-2xl">
+        A passionate software engineer and developer building modern web and mobile applications.
+      </p>
+      <a href="#projects" class="mt-6 px-6 py-3 bg-amber-500 text-black rounded-lg font-semibold hover:bg-amber-400 transition">
+        View My Work
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-black bg-opacity-70 text-center fade-in">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="max-w-3xl mx-auto text-lg leading-relaxed">
+        I’m Mohamed El-Maghraby, a fresh graduate in Computer Engineering with experience in
+        web and mobile development. Skilled in React, React Native, Flutter, Node.js, and .NET.
+        I love solving problems and building impactful applications.
+      </p>
+    </section>
+
+  </div> <!-- End background wrapper -->
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-black bg-opacity-80 fade-in">
+    <h2 class="text-3xl font-bold text-center mb-10">Projects</h2>
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
+      
+      <!-- Project Card -->
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Warehouse Management System</h3>
+        <p class="text-sm mb-4">An autonomous warehouse management app built using React Native...</p>
+        <a href="https://github.com/Maghraby14/Warehouse-Manegment-System-Grad-project-" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Spotify Jamming</h3>
+        <p class="text-sm mb-4">A React app that lets users search songs, create playlists...</p>
+        <a href="https://github.com/Maghraby14/Spotify-jamming" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">University Student Portal</h3>
+        <p class="text-sm mb-4">A web portal for students using HTML, CSS, JS, PHP, and MS SQL...</p>
+        <a href="https://github.com/Maghraby14/University-Student-Portal" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Glustack-ui To-do List Application</h3>
+        <p class="text-sm mb-4">A Mobile application made using React Native with features like creating lists and tasks</p>
+        <a href="https://github.com/Maghraby14/GluStack-ToDoList" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">Online Registration System</h3>
+        <p class="text-sm mb-4">A web application made using .net Core, C# , Blazor and MS SQL for Student Registration in College .</p>
+        <a href="https://github.com/Maghraby14/Online-Registration-System" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+      <div class="project-card bg-gray-900 bg-opacity-70 rounded-xl p-6 shadow-lg hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">College System Flutter</h3>
+        <p class="text-sm mb-4">This Flutter project is a college system application consisting of five main pages. The project integrates Firebase Authentication, an external API (Mocky), and Firebase Realtime Database to provide a seamless user experience.</p>
+        <a href="https://github.com/Maghraby14/College-System-Flutter" class="text-amber-400 hover:underline">View Details</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 bg-black bg-opacity-70 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+    <p class="mb-6">Feel free to reach out for collaborations or opportunities!</p>
+    <form class="max-w-xl mx-auto space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full px-4 py-2 rounded-lg text-black" required>
+      <input type="email" placeholder="Your Email" class="w-full px-4 py-2 rounded-lg text-black" required>
+      <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-2 rounded-lg text-black" required></textarea>
+      <button type="submit" class="px-6 py-3 bg-amber-500 text-black rounded-lg font-semibold hover:bg-amber-400 transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center bg-black bg-opacity-80 fade-in">
+    <p class="text-sm">&copy; 2025 Mohamed El-Maghraby. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for interactivity -->
+  <script>
+    // Navbar background change on scroll
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add("bg-black", "bg-opacity-90", "shadow-lg");
+      } else {
+        navbar.classList.remove("bg-opacity-90", "shadow-lg");
+        navbar.classList.add("bg-opacity-60");
+      }
+    });
+
+    // Fade-in on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = {
+      threshold: 0.2
+    };
+    const appearOnScroll = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+
+    // Project card hover effect (JS adds glow)
+    const cards = document.querySelectorAll('.project-card');
+    cards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        card.classList.add("shadow-amber-500/50");
+      });
+      card.addEventListener('mouseleave', () => {
+        card.classList.remove("shadow-amber-500/50");
+      });
+    });
+  </script>
+
+</body>
+</html>
